@@ -1,180 +1,194 @@
+ <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080d1b,35:172554,70:1d4ed8,100:38bdf8&height=250&section=header&text=KERRY&fontSize=85&fontColor=ffffff&fontAlignY=42&animation=twinkling&stroke=38bdf8&strokeWidth=1&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20DEVELOPMENT%20%7C%20AI&descSize=14&descAlignY=65" width="100%" />
 
-\<!-- ═════════════════════════════ HERO ═════════════════════════════ -->
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=700&color=38BDF8&center=true&vCenter=true&width=750&height=55&lines=Hello%2C+World!+I'm+Kerry+%F0%9F%91%8B;Building+ideas+into+digital+experiences;Exploring+Full-Stack+Development+%26+AI;Designing.+Developing.+Innovating.;Always+learning%2C+always+building." alt="Typing animation" />
 
-\<div align="center">
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,35:1e3a8a,70:2563eb,100:38bdf8&height=260&section=header&text=Kerry&fontSize=75&fontColor=ffffff&fontAlignY=40&animation=twinkling&stroke=38bdf8&strokeWidth=1&desc=Software%20Engineering%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast&descSize=16&descAlignY=65](https://capsule-render.vercel.app/api?type=venom\&color=0:0f172a,35:1e3a8a,70:2563eb,100:38bdf8\&height=260\&section=header\&text=Kerry\&fontSize=75\&fontColor=ffffff\&fontAlignY=40\&animation=twinkling\&stroke=38bdf8\&strokeWidth=1\&desc=Software%20Engineering%20Student%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast\&descSize=16\&descAlignY=65)" width="100%" alt="Kerry" />
+<a href="https://github.com/CodeMasterKerry">
+<img src="https://img.shields.io/badge/GitHub-CodeMasterKerry-161b22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=CodeMasterKerry&style=for-the-badge&color=38bdf8&label=VISITORS" />
+<img src="https://img.shields.io/badge/Location-Ethiopia-22c55e?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=750&height=50&lines=Turning+ideas+into+real-world+software;Building+modern+web+applications;Exploring+AI%2C+ML+%26+intelligent+automation;Learning%2C+building%2C+and+growing+every+day](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=21\&duration=2600\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=50\&lines=Turning+ideas+into+real-world+software;Building+modern+web+applications;Exploring+AI%2C+ML+%26+intelligent+automation;Learning%2C+building%2C+and+growing+every+day)" alt="Typing animation" />
+</div>
 
-\<a href="[https://github.com/CodeMasterKerry](https://github.com/CodeMasterKerry)">\<img src="[https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
-\<img src="[https://komarev.com/ghpvc/?username=CodeMasterKerry&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=CodeMasterKerry\&style=for-the-badge\&color=38BDF8\&label=PROFILE+VIEWS)" alt="Profile views" />
-\<img src="[https://img.shields.io/badge/Building-My%20Future-22C55E?style=for-the-badge&labelColor=0F172A](https://img.shields.io/badge/Building-My%20Future-22C55E?style=for-the-badge\&labelColor=0F172A)" />
+---
 
-\</div>
+## ✦ A little about me
 
-\<br/>
+<img align="right" width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation" />
 
-\<!-- ═════════════════════════════ ABOUT ═════════════════════════════ -->
+Hey! I'm **Kerry (Keriya Abdellah)**, a Software Engineering student at **Wollo University, Ethiopia** 🇪🇹.
 
-## 👋 About Me
+I'm passionate about creating meaningful digital experiences through software engineering, technology, and creativity.
 
-\<table>
-\<tr>
-\<td width="55%" valign="top">
+I enjoy taking an idea, understanding the problem behind it, and turning it into something real — from beautiful user interfaces to functional backend systems.
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=1800&pause=500&color=22C55E&multiline=true&repeat=true&width=450&height=120&lines=%24+whoami;%3E+Kerry+%7C+Software+Engineering+Student;%24+location;%3E+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9;%24+mission;%3E+Build.+Create.+Innovate](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=14\&duration=1800\&pause=500\&color=22C55E\&multiline=true\&repeat=true\&width=450\&height=120\&lines=%24+whoami;%3E+Kerry+%7C+Software+Engineering+Student;%24+location;%3E+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9;%24+mission;%3E+Build.+Create.+Innovate)." alt="Terminal introduction" />
+- 💻 Developing my full-stack engineering skills.
+- 🎨 Exploring UI/UX and creative design.
+- 🤖 Learning Artificial Intelligence and Machine Learning.
+- ⚙️ Exploring business automation and intelligent workflows.
+- 🚀 Building practical projects and real-world solutions.
+- 🌍 Working toward becoming an independent developer with a global impact.
 
-I'm a Software Engineering student at **Wollo University, Ethiopia**, passionate about technology, creativity, and building software that solves real-world problems.
+<br clear="right"/>
 
-My journey started with curiosity about how technology works. Today, I'm developing my skills in full-stack web development, exploring artificial intelligence, and learning how to turn ideas into complete digital products.
+## ✦ My developer mindset
 
-I believe in learning by building, experimenting, and constantly challenging myself.
+<div align="center">
 
-\</td>
-\<td width="45%" valign="top">
+*"I don't just want to learn how technology works. I want to build things that make a difference."*
 
-```js
+</div>
+
+```javascript
 const kerry = {
-  name: "Kerry",
-  location: "Ethiopia 🇪🇹",
-  education: "Software Engineering",
-  university: "Wollo University",
+    name: "Kerry",
+    fullName: "Keriya Abdellah",
+    education: "Software Engineering",
+    university: "Wollo University",
+    country: "Ethiopia 🇪🇹",
 
-  interests: [
-    "Full-Stack Development",
-    "Artificial Intelligence",
-    "Machine Learning",
-    "UI/UX Design",
-    "Automation",
-    "Creative Technology"
-  ],
+    focus: [
+        "Full-Stack Development",
+        "Software Engineering",
+        "AI & Machine Learning",
+        "UI/UX Design",
+        "Automation"
+    ],
 
-  currentlyLearning: [
-    "Advanced Web Development",
-    "Backend Engineering",
-    "AI & Machine Learning"
-  ],
+    goal: "Build impactful technology",
 
-  philosophy: "Learn. Build. Innovate."
+    mindset: "Curiosity → Learning → Building → Improving"
 };
 ```
 
-\</td>
-\</tr>
-\</table>
+---
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:38bdf8,100:0d1117&height=2](https://capsule-render.vercel.app/api?type=rect\&color=0:0d1117,50:38bdf8,100:0d1117\&height=2)" width="100%" />
+## ✦ Tech stack & tools
 
-\<!-- ═════════════════════════════ TECH STACK ═════════════════════════════ -->
+### Frontend
 
-## 🛠️ Technologies & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
+</p>
 
-### Frontend Development
+### Backend & Database
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind\&theme=dark)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma&theme=dark" />
+</p>
 
-### Backend Development
+### Programming & Exploration
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,prisma&theme=dark](https://skillicons.dev/icons?i=nodejs,express,prisma\&theme=dark)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</p>
 
-### Databases
+### Tools & Creative Technology
 
-\<p> \<img src="[https://skillicons.dev/icons?i=postgres&theme=dark](https://skillicons.dev/icons?i=postgres\&theme=dark)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" />
+</p>
 
-### Development Tools
+<p>
+<img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Exploring-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+</p>
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,figma\&theme=dark)" /> \</p>
+---
 
-### Exploring
+## ✦ What I'm building
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" /> \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-Exploring-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-Exploring-8B5CF6?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge](https://img.shields.io/badge/Automation-n8n-EA4B71?style=for-the-badge)" /> \</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:38bdf8,100:0d1117&height=2](https://capsule-render.vercel.app/api?type=rect\&color=0:0d1117,50:38bdf8,100:0d1117\&height=2)" width="100%" />
+### 🚘 Automotive Platform
 
-\<!-- ═════════════════════════════ WHAT I BUILD ═════════════════════════════ -->
+A comprehensive automotive dealership platform combining a premium customer-facing website with an internal management system.
 
-## 🚀 What I'm Passionate About
+**Key areas:**
+- Vehicle inventory management
+- Customer and sales management
+- Test-drive management
+- Staff roles and permissions
+- Business operations and approvals
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 💻 Full-Stack Development
+### 📦 E-SIMS
 
-Building modern, responsive web applications with elegant interfaces, reliable APIs, and well-structured databases.
+An inventory management system built to streamline product and business operations.
 
-### 🤖 AI & Machine Learning
+**Key areas:**
+- Inventory management
+- User authentication
+- Role-based access control
+- Backend API development
+- PostgreSQL database integration
 
-Exploring intelligent systems, machine learning concepts, and practical applications of AI.
+</td>
+</tr>
+</table>
 
-\</td> \<td width="50%" valign="top">
+---
 
-### ⚙️ Automation & Technology
+## ✦ Beyond code
 
-Creating smarter workflows and exploring how automation can solve everyday business problems.
+I believe great technology comes from combining technical knowledge with creativity.
 
-### 🎨 Design & Creativity
+| Area | What interests me |
+|:---|:---|
+| 🎨 Design | UI/UX, visual identity, graphic design |
+| 🤖 AI | Machine learning, intelligent applications |
+| ⚙️ Automation | AI agents and business workflows |
+| 🎬 Creativity | Video editing and digital content |
+| 🌐 Entrepreneurship | Digital products and online businesses |
 
-Combining programming, UI/UX design, graphic design, and creative thinking to build memorable digital experiences.
+---
 
-\</td>
-\</tr>
-\</table>
+## ✦ GitHub activity
 
-\<!-- ═════════════════════════════ PROJECTS ═════════════════════════════ -->
+<div align="center">
 
-## 🌟 Projects I'm Working On
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodeMasterKerry&theme=tokyonight" alt="GitHub stats" />
 
-**Automotive Platform**
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CodeMasterKerry&theme=tokyonight" alt="Most used languages" />
 
-A full-stack automotive dealership platform designed to bring vehicle inventory, customer management, sales operations, test drives, and internal administration together.
+<br/><br/>
 
-**E-SIMS — Inventory Management System**
+<img width="80%" src="https://streak-stats.demolab.com?user=CodeMasterKerry&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak" />
 
-A web-based inventory management system focused on managing products, users, roles, and business operations.
+<br/><br/>
 
-*I'm continuously improving these projects as I grow as a developer.*
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeMasterKerry&theme=tokyonight" alt="Contribution graph" />
 
-\<!-- ═════════════════════════════ GITHUB STATS ═════════════════════════════ -->
+</div>
 
-## 📊 GitHub Analytics
+---
 
-\<div align="center">
+## ✦ Let's connect
 
-\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodeMasterKerry&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodeMasterKerry\&theme=tokyonight)" height="165" alt="GitHub statistics" />
+<div align="center">
 
-\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CodeMasterKerry&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CodeMasterKerry\&theme=tokyonight)" height="165" alt="Most used languages" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=700&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=Have+an+idea%3F+Let's+build+it.;Open+to+learning+and+collaboration.;The+best+is+still+being+built." alt="Connect animation" />
 
-\<img width="82%" src="[https://streak-stats.demolab.com?user=CodeMasterKerry&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=CodeMasterKerry\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" alt="GitHub contribution streak" />
+<a href="https://github.com/CodeMasterKerry">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github" />
+</a>
 
-\<img width="95%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeMasterKerry&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeMasterKerry\&theme=tokyonight)" alt="GitHub contribution overview" />
+<br/><br/>
 
-\</div>
+**Made with curiosity, creativity, and lots of code.**
 
-\<!-- ═════════════════════════════ CONNECT ═════════════════════════════ -->
+🇪🇹 **Building from Ethiopia. Dreaming globally.**
 
-\<div align="center">
+*Keep learning. Keep creating. Keep becoming.*
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:2563eb,100:080d1b&height=130&section=footer" width="100%" />
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Dream+big.+Start+small.+Build+consistently.;The+journey+of+a+thousand+lines+begins+with+one.;Let](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=19\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=650\&height=40\&lines=Dream+big.+Start+small.+Build+consistently.;The+journey+of+a+thousand+lines+begins+with+one.;Let)'s+create+something+meaningful+together." alt="Closing message" />
-
-\<a href="[https://github.com/CodeMasterKerry](https://github.com/CodeMasterKerry)">
-\<img src="[https://img.shields.io/badge/Explore_My_GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_GitHub-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-\</a>
-
-\<br/>\<br/>
-
-**Building from Ethiopia 🇪🇹 | Thinking beyond boundaries 🌍**
-
-*One project, one skill, and one step forward at a time.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:2563eb,80:1e3a8a,100:0f172a&height=140&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:38bdf8,50:2563eb,80:1e3a8a,100:0f172a\&height=140\&section=footer\&animation=twinkling)" width="100%" alt="" />
-
-\</div>
+</div>
