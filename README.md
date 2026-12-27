@@ -165,7 +165,9 @@ I believe great technology comes from combining technical knowledge with creativ
 
 <br/><br/>
 
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeMasterKerry&theme=tokyonight" alt="Contribution graph" />
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=CodeMasterKerry&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"
+alt="GitHub Statistics" />
 
 </div>
 
