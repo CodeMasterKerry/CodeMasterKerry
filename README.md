@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:080d1b,35:172554,70:1d4ed8,100:38bdf8&height=250&section=header&text=KERRY&fontSize=85&fontColor=ffffff&fontAlignY=42&animation=twinkling&stroke=38bdf8&strokeWidth=1&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20DEVELOPMENT%20%7C%20AI&descSize=14&descAlignY=65" width="100%" />
 
@@ -156,33 +155,19 @@ I believe great technology comes from combining technical knowledge with creativ
 
 <div align="center">
 
-<!-- ALL-TIME PUBLIC GITHUB STATISTICS -->
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodeMasterKerry&theme=tokyonight" alt="GitHub stats" />
 
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=CodeMasterKerry&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&cache_seconds=21600"
-alt="All-time GitHub statistics" />
-
-<!-- MOST USED PROGRAMMING LANGUAGES -->
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeMasterKerry&layout=compact&theme=tokyonight&hide_border=true"
-alt="Most used programming languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CodeMasterKerry&theme=tokyonight" alt="Most used languages" />
 
 <br/><br/>
 
-<!-- CONTRIBUTION STREAK -->
-
-<img width="80%"
-src="https://streak-stats.demolab.com?user=CodeMasterKerry&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"
-alt="GitHub contribution streak" />
+<img width="80%" src="https://streak-stats.demolab.com?user=CodeMasterKerry&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak" />
 
 <br/><br/>
 
-<!-- CONTRIBUTION ACTIVITY GRAPH -->
-
-<img width="95%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeMasterKerry&theme=tokyonight"
-alt="GitHub contribution activity graph" />
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=CodeMasterKerry&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"
+alt="GitHub Statistics" />
 
 </div>
 
